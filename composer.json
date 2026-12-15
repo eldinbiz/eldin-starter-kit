@@ -27,7 +27,7 @@
         "socialiteproviders/saml2": "^4.9"
     },
     "require-dev": {
-        "eldinbiz/laravel-rubberstamp": "*@dev",
+        "eldinbiz/laravel-rubberstamp": "^0.4.5",
         "fakerphp/faker": "^1.23",
         "laravel/boost": "^2.4",
         "laravel/pail": "^1.2.5",
@@ -112,13 +112,6 @@
         {
             "type": "path",
             "url": "app-modules/*",
-            "options": {
-                "symlink": true
-            }
-        },
-        {
-            "type": "path",
-            "url": "../laravel-rubberstamp",
             "options": {
                 "symlink": true
             }
